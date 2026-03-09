@@ -1,0 +1,22 @@
+Our story starts in a village, your wife/husband gets sick and you to the village's sorcerer in order to obtain a cure.
+
+The sorcerer tells you that the only thing that can cure your wife/husband is a magical tomato that is located at the top of a sacred cliff.
+To get to that cliff, you will need to wander in a forest full of magical creatures.
+
+The sorcerer gives you a map on which a trail is drawn and you start your adventure...
+When getting out of the village, you come across a broken bridge. You must take your first choice :
+________________________________________________________________________________________
+|///////////////////////////////////////////////////////////////////////////////////////|
+|///////////////////////////////////////////////////////////////////////////////////////|
+|								/////			|
+|	You walk through the river but you get sick.		/////	   "cross"	|
+|								/////			|
+|///////////////////////////////////////////////////////////////////////////////////////|
+|///////////////////////////////////////////////////////////////////////////////////////|	[#..................] 5%
+|								/////		        |
+|		You try to jump over the river, 		/////	   "jump"	|
+|	but risk slipping and falling into the water. 		/////	        	|
+|								/////			|
+|///////////////////////////////////////////////////////////////////////////////////////|
+|///////////////////////////////////////////////////////////////////////////////////////|
+|_______________________________________________________________________________________|

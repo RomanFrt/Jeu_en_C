@@ -1,0 +1,269 @@
+Our story starts in a village, your wife/husband gets sick and you to the village's sorcerer in order to obtain a cure. The sorcerer tells you that the only thing that can cure your wife/husband is a magical tomato that is located at the top of a sacred cliff. To get to that cliff, you will need to wander in a forest full of magical creatures. The sorcerer gives you a map on which a trail is drawn and you start your adventure... 
+When getting out of the village, you come across a broken bridge. You have to take your first choice :
+ 
+Choice 1 : You walk through the river but you get sick
+Choice 2 : You try to jump over the river, but risk slipping and falling into the water
+
+	You chose to just walk through the river
+	{
+		You walk through the river whithout any problem but you realise that not only you're sick, but you also lost one of your 2 shoes because of the water stream.
+		You continue your journey until you encounter a fairy that asks you to choose a number between 0 and 10 and, if you guessed the right number, she'll reward you with something amazing.
+		You chose 7, it's the correct number
+		{
+			The fairy cures you, gives you a new pair of shoes and wishes you good luck for your journey
+			Following the path on the map, you come across a mount that you decide to climb. It was a shortcut that helped you get a lot closer to the cliff.
+			The night falls and you're tired because of your climb so you decide to light up a firecamp and to get some rest during the night.
+			You go on with your jouney after getting some energy back.
+			Thanks to your map, you keep following your path until you finally arrive to your final destination : the sacred cliff.
+			Here, you meet your last trial, the trial of "Father fourre-tout". This test consists of a simple riddle.
+			His riddle is the next : To a family I belong, but I am assimilated to another. There are multiple ways to use me and the italians need me to realise one of their most known creation ! Who am I ?
+			You have 5 choices :
+			
+			Choice 1 :
+			{
+				Ginger. Sadly no, the answer is not ginger. You're not making a lot of efforts are you. GAME OVER
+			}
+
+			Choice 2 : 
+			{
+				A tomato. Yes, tomato was the right answer ! Shouldn't be that complicated.
+				"Father fourre-tout" lets you go and you finally obtain the magical tomato.
+				
+				Choice 1 :
+				{
+					You eat the magical tomato ????
+					ARE YOU STUPID, WHY DID YOU DO THAT, NWO YOU CAN'T CURE YOUR TRUE LOVE. BAD ENDING
+				}
+
+				Choice 2 : 
+				{
+					You come back home and you give it to your true love to cure them.
+					Bravo, you saved your love and became a hero among the village. GOOD ENDING.
+				}
+			}
+
+			Choice 3 :
+			{
+				Gravel. Yes of course, and a banana while you're at it. You're crazy . GAME OVER
+			}
+
+			Choice 4 : 
+			{
+				Kamoulox. "Kakamou kakamou kakamoulox". Nah seriously that's not the right answer. How old are you to know that ? GAME OVER 
+			}
+
+			Choice 5 : 
+			{
+				The black Sea. Did you even understand the question ? You're completely off the point. GAME OVER
+			}
+		}
+		
+		You choose any number but 7, it's incorrect.
+		{
+			The fairy wishes you good luck and you go on with your journey.
+			While following the path on the map, you come across a mount, however you don't take the risk to climb it because you're missing a shoe. You don't want to risk getting hurt.
+			You meet a weird sorcerer in the forst that notices your sickness and proposes you a potion to cure it.
+			You accept the potion.
+			{
+				You drink the potion and... You faint. The weird sorcerer takes you to his tower and you'll never leave it. Did nobody told you not to trust strangers ?
+				GAME OVER 
+			}
+			
+			You refuse the potion
+			{
+				The sorcerer is clearly unhappy, but he doesn't insist. Your sickness cures with time, it was just a cough.
+				Night falls, you decide to light up a fireplace and to rest for the night.
+				During the night, you hear little footstep noises, you open your eyes and you see gnomes, looking through your stuff. You stand up and catch them in the act and they ask you to spare them.
+
+				You spare the gnomes
+				{
+					You spare the gnomes and let them escape, realising later that they stole your map.
+					You randomly wander through the forest, trying to remember the path drawn on your map.
+					You hear weird noises in the forst... You approach the place where the noises are coming from until you realise it's an ogre... With a splinter in its foot.
+					You introduce yourself to the ogre and help him get rid of the splinter
+					{
+						The ogre sees you, catches you and eats you. What kind of idea is this, helping an ogre ??? You must be crazy ! GAME OVER
+					}
+					You ignore the ogre and continue your route 
+					{
+						After walking for a whole week, you realise it's over... You're lost and die of hunger. It's easier to wander in a forest with a map. GAME OVER
+					}
+				}
+			
+				You don't spare them and you punish them
+				{
+					You punish the gnomes and get back what they stole from you, your map
+					You continue your adventure after getting a nice rest.
+					Thanks to your map, you keep following your path until you finally arrive to your final destination : the sacred cliff.
+					Here, you meet your last trial, the trial of "Father fourre-tout". This test consists of a simple riddle.
+					His riddle is the next : To a family I belong, but I am assimilated to another. There are multiple ways to use me and the italians need me to realise one of their most known creation ! Who am I ?
+					You have 5 choices :
+			
+					Choice 1 :
+					{
+						Ginger. Sadly no, the answer is not ginger. You're not making a lot of efforts are you. GAME OVER
+					}	
+
+					Choice 2 : 
+					{
+						A tomato. Yes, tomato was the right answer ! Shouldn't be that complicated.
+						"Father fourre-tout" lets you go and you finally obtain the magical tomato.
+				
+						Choice 1 :
+						{
+							You eat the magical tomato ????
+							ARE YOU STUPID, WHY DID YOU DO THAT, NWO YOU CAN'T CURE YOUR TRUE LOVE. BAD ENDING
+						}
+
+						Choice 2 : 
+						{
+							You come back home and you give it to your true love to cure them.
+							Bravo, you saved your love and became a hero among the village. GOOD ENDING.
+						}
+					}
+
+					Choice 3 :
+					{
+						Gravel. Yes of course, and a banana while you're at it. You're crazy . GAME OVER
+					}
+
+					Choice 4 : 
+					{
+						Kamoulox. "Kakamou kakamou kakamoulox". Nah seriously that's not the right answer. How old are you to know that ? GAME OVER 
+					}
+
+					Choice 5 : 
+					{
+						The black Sea. Did you even understand the question ? You're completely off the point. GAME OVER
+					}
+				}
+			}
+		}
+	}
+	You try to jump over the river 
+	{
+		You slip and fall in the water, losing the sword you took and one of your shoes but you continue your journey 
+		On your way to the mountain, you meet a magical donkey that can talk. The donkey accepts to help you In exchange of a carrot that you were keeping for later.
+		You don't give it the carrot
+		{
+			It was a trap, the donkey sends you back in the past. Not giving a carrot to a donkey is mean, why didn't you do it ? GAME OVER
+		}
+		You give it the carrot
+		{
+			The donkey congratulates you for not falling in his trap and gives you a healing potion.
+			You continue your journey until you encounter a fairy that asks you to choose a number between 0 and 10 and, if you guess the right number, she'll reward you with something amazing.
+		You chose 7, it's the correct number
+		{
+			The fairy cures you, gives you a new pair of shoes and wishes you good luck for your journey
+			Following the path on the map, you come across a mount that you decide to climb. It was a shortcut that helped you get a lot closer to the cliff.
+			The night falls and you're tired because of your climb so you decide to light up a firecamp and to get some rest during the night.
+			You go on with your jouney after getting some energy back.
+			Thanks to your map, you keep following your path until you finally arrive to your final destination : the sacred cliff.
+			Here, you meet your last trial, the trial of "Father fourre-tout". This test consists of a simple riddle.
+			His riddle is the next : To a family I belong, but I am assimilated to another. There are multiple ways to use me and the italians need me to realise one of their most known creation ! Who am I ?
+			You have 5 choices :
+			
+			Choice 1 :
+			{
+				Ginger. Sadly no, the answer is not ginger. You're not making a lot of efforts are you. GAME OVER
+			}
+
+			Choice 2 : 
+			{
+				A tomato. Yes, tomato was the right answer ! Shouldn't be that complicated.
+				"Father fourre-tout" lets you go and you finally obtain the magical tomato.
+				
+				Choice 1 :
+				{
+					You eat the magical tomato ????
+					ARE YOU STUPID, WHY DID YOU DO THAT, NWO YOU CAN'T CURE YOUR TRUE LOVE. BAD ENDING
+				}
+
+				Choice 2 : 
+				{
+					You come back home and you give it to your true love to cure them.
+					Bravo, you saved your love and became a hero among the village. GOOD ENDING.
+				}
+			}
+
+			Choice 3 :
+			{
+				Gravel. Yes of course, and a banana while you're at it. You're crazy . GAME OVER
+			}
+
+			Choice 4 : 
+			{
+				Kamoulox. "Kakamou kakamou kakamoulox". Nah seriously that's not the right answer. How old are you to know that ? GAME OVER 
+			}
+
+			Choice 5 : 
+			{
+				The black Sea. Did you even understand the question ? You're completely off the point. GAME OVER
+			}
+		}
+		You choose any number but 7, it's incorrect.
+		{
+			The fairy wishes you good luck and you go on with your journey.
+			Night falls and you see a vampire in the forest. It still hasn't noticed you.
+			You try to assassinate the vampire.
+			{
+				You remember that you don't have a sword, the vampire notices you and drinks your "juice". Did you really think you could win against a vampire whitout any weapon ? GAME OVER
+			}
+			You hide until it leaves.
+			{
+				The vampire leaves and you decide to set up a campfire for the night.
+				You get back on track after a good night.
+				You find some sort of weird slime on the ground
+				You touch it
+				{
+					Your hand gets absorbed by the slime, then your arm too, and without you even realising it, the slime has completely absorbed you
+					That slime was a creature, and it just ate you. Poking unknown substances is dangerous. GAME OVER
+				}
+				You ignore it and keep on with your journey
+				{
+					Thanks to your map, you keep following your path until you finally arrive to your final destination : the sacred cliff.
+					Here, you meet your last trial, the trial of "Father fourre-tout". This test consists of a simple riddle.
+					His riddle is the next : To a family I belong, but I am assimilated to another. There are multiple ways to use me and the italians need me to realise one of their most known creation ! Who am I ?
+					You have 5 choices :
+			
+					Choice 1 :
+					{
+						Ginger. Sadly no, the answer is not ginger. You're not making a lot of efforts are you. GAME OVER
+					}	
+
+					Choice 2 : 
+					{
+						A tomato. Yes, tomato was the right answer ! Shouldn't be that complicated.
+						"Father fourre-tout" lets you go and you finally obtain the magical tomato.
+				
+						Choice 1 :
+						{
+							You eat the magical tomato ????
+							ARE YOU STUPID, WHY DID YOU DO THAT, NWO YOU CAN'T CURE YOUR TRUE LOVE. BAD ENDING
+						}
+
+						Choice 2 : 
+						{
+							You come back home and you give it to your true love to cure them.
+							Bravo, you saved your love and became a hero among the village. GOOD ENDING.
+						}
+					}
+
+					Choice 3 :
+					{
+						Gravel. Yes of course, and a banana while you're at it. You're crazy . GAME OVER
+					}
+
+					Choice 4 : 
+					{
+						Kamoulox. "Kakamou kakamou kakamoulox". Nah seriously that's not the right answer. How old are you to know that ? GAME OVER 
+					}
+
+					Choice 5 : 
+					{
+						The black Sea. Did you even understand the question ? You're completely off the point. GAME OVER
+					}
+				}
+			}
+		}
+	}

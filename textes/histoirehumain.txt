@@ -1,0 +1,266 @@
+		Vous traversez la rivière sans problème mais vous vous rendez compte qu'en plus d'être tombé malade, vous avez perdu l'une de vos chaussures à cause du fort courant de la rivière
+		Vous continuez votre route jusqu'à ce que vous tombiez sur une fée qui vous demande de choisir un nombre entre 0 et 10 et, si vous choisissez le bon, elle vous récompensera avec quelque chose de grandiose 
+		Vous choisissez 7, c'est le bon nombre
+		{
+			La fée vous soigne, vous donne une nouvelle paire de chaussures neuves et vous souhaite bonne chance pour la suite.
+			En suivant votre route vous tombez sur un mont que vous décidez d'escalader. C'était un raccourci qui vous permet de grandement avancer.
+			La nuit tombe et vous êtes fatigué de votre escalade donc vous décidez de faire un feu de camp et de vous reposez pour la nuit.
+			Vous continuez votre route après un bon repos.
+			Grâce à votre carte, vous continuez votre chemin jusqu'à arriver à votre destination finale : La falaise sacrée du plant de tomate magique.
+			Ici, vous rencontrerez votre dernière épreuve, l'épreuve du Père fourre-tout. Cette épreuve consiste en une simple énigme posée par le Père fourre-tout.
+			Son énigme est la suivante :  Á une famille j'appartiens, mais à une autre on m'assimile. Il existe plusieurs façon de m'utiliser et les italiens ont besoin de moi pour réaliser une de leur création les 				plus connues ! Qui suis-je ? 
+			5 choix s'offrent à vous :
+			
+			Choix 1 :
+			{
+				Du gingembre. Et non la réponse n'est pas du gingembre. Enfin t'as pas fait d'efforts là. GAME OVER
+			}
+
+			Choix 2 : 
+			{
+				Une tomate. Et oui la bonne réponse était une tomate ! Pas trop compliqué normalement.
+				Le Père fourre-tout vous laisse passer et vous obtenez enfin la tomate magique.
+				
+				Choix 1 :
+				{
+					Vous mangez la tomate magique ????
+					MAIS T'ES COMPLÈTEMENT TIMBRÉ, POURQUOI T'AS FAIT ÇA, MAINTENANT TU NE PEUX PLUS SOIGNER L'AMOUR DE TA VIE. BAD ENDING
+				}
+
+				Choix 2 : 
+				{
+					Vous rentrez chez vous et la donnez à votre bien aimée pour la soigner.
+					Bravo, vous avez sauvé votre bien aimée et êtes devenu un héros dans le village, GOOD ENDING.
+				}
+			}
+
+			Choix 3 :
+			{
+				Le gravier. Bah oui et une banane tant que t'y es. T'es complètement fou ma parole. GAME OVER
+			}
+
+			Choix 4 : 
+			{
+				Kamoulox. "Kakamou kakamou kakamoulox". Nan sérieusement c'est pas ça la bonne réponse, mais t'as quel âge pour connaître ça toi ? GAME OVER 
+			}
+
+			Choix 5 : 
+			{
+				La mer noire. T'as compris la question ? Parce que là t'es complètement à côté de la plaque mon vieux. GAME OVER
+			}
+		}
+		
+		Vous choisissez un nombre autre que 7, c'est incorrect.
+		{
+			La fée vous souhaite bonne chance et vous continuez votre route.
+			En suivant votre route vous tombez sur un mont, cependant vous ne prenez pas le risque de l'escalader car il vous manque une chaussure, vous ne voulez pas risquer une blessure.
+			Vous rencontrez un étrange sorcier dans la forêt qui remarque votre maladie et vous propose une potion pour vous soigner.
+			Vous acceptez la potion.
+			{
+				Vous buvez la potion et... Vous tombez dans les pommes. L'étrange sorcier vous amène dans sa tour et vous n'en sortirez jamais. On ne vous a jamais dit qu'il ne fallait pas faire confiance aux inconnus ?
+				GAME OVER 
+			}
+			
+			Vous refusez la potion
+			{
+				Le sorcier est mécontent mais n'insiste pas. Votre maladie se soigne avec le temps, c'était une simple toux.
+				La nuit tombe, vous décidez de faire un feu de camp et de vous reposez pour la nuit. 
+				Durant la nuit vous entendez des petits bruits de pas, vous ouvrez les yeux et voyez des nains en train de fouiller dans vos affaire. Vous vous levez et les surprenez dans l'acte et ils vous implorent 
+				de les épargner.
+
+				Vous épargnez les nains
+				{
+					Vous épargnez les nains et les laissez partir, réalisant plus tard qu'ils vous ont volé votre carte.
+					Vous traversez donc la forêt au hasard, en essayant de vous souvenir du chemin marqué sur votre carte.
+					Vous entendez d'étranges bruits au loin... Vous vous en approchez jusqu'à ce que vous réalisiez qu'il s'agit d'un ogre... Avec une écharde dans le pied.
+					Vous vous présentez à l'ogre et l'aidez à enlever cette écharde
+					{
+						L'ogre vous vois, vous attrape et vous mange tout cru. Quelle idée de se présenter à un ogre ??? Faut être fou ! GAME OVER
+					}
+					Vous l'ignorez et continuez votre route
+					{
+						Après une semaine de marche, vous vous rendez bien compte que c'est la fin... Vous êtes perdu et vous mourrez de faim. C'est plus facile de se déplacer en forêt avec une carte. GAME OVER
+					}
+				}
+			
+				Vous ne les épargnez pas et vous vous "débarrassez d'eux"
+				{
+					Vous vous "débarrassez" des nains et récupérez ce qu'ils vous avaient pris, votre carte
+					Vous continuez votre route après un bon repos.
+					Grâce à votre carte, vous continuez votre chemin jusqu'à arriver à votre destination finale : La falaise sacrée du plant de tomate magique.
+					Ici, vous rencontrerez votre dernière épreuve, l'épreuve du Père fourre-tout. Cette épreuve consiste en une simple énigme posée par le Père fourre-tout.
+					Son énigme est la suivante :  Á une famille j'appartiens, mais à une autre on m'assimile. Il existe plusieurs façon de m'utiliser et les italiens ont besoin de moi pour réaliser une
+					de leur création les plus connues ! Qui suis-je ? 
+					5 choix s'offrent à vous :
+			
+					Choix 1 :
+					{
+						Du gingembre. Et non la réponse n'est pas du gingembre. Enfin t'as pas fait d'efforts là. GAME OVER
+					}
+
+					Choix 2 : 
+					{
+						Une tomate. Et oui la bonne réponse était une tomate ! Pas trop compliqué normalement.
+						Le Père fourre-tout vous laisse passer et vous obtenez enfin la tomate magique.
+						
+						Choix 1 :
+						{
+							Vous mangez la tomate magique ????
+							MAIS T'ES COMPLÈTEMENT CON, POURQUOI T'AS FAIT ÇA, MAINTENANT TU NE PEUX PLUS SOIGNER L'AMOUR DE TA VIE. BAD ENDING
+						}
+	
+						Choix 2 : 
+						{
+							Vous rentrez chez vous et la donnez à votre bien aimée pour la soigner.
+							Bravo, vous avez sauvé votre bien aimée et êtes devenu un héros dans le village, GOOD ENDING.
+						}
+					}
+
+					Choix 3 :
+					{
+						Le gravier. Bah oui et une banane tant que t'y es. T'es complètement fou ma parole. GAME OVER
+					}
+
+					Choix 4 : 
+					{
+						Kamoulox. "Kakamou kakamou kakamoulox". Nan sérieusement c'est pas ça la bonne réponse, mais t'as quel âge pour connaître ça toi ? GAME OVER 
+					}
+
+					Choix 5 : 
+					{
+						La mer noire. T'as compris la question ? Parce que là t'es complètement à côté de la plaque mon vieux. GAME OVER
+					}
+				}
+			}
+		}
+	}
+	Vous essayez de sauter par dessus la rivière 
+	{
+		Vous glissez et tombez à l'eau, perdant l'épée que vous aviez pris et l'une de vos 2 chaussures mais continuez votre route 
+		Sur votre chemin, vous rencontrez un âne magique qui est capable de parler. L'âne accepte de vous venir en aide en échange d'une carotte que vous gardiez pour plus tard
+		Vous ne lui donnez pas la carotte
+		{
+			L'âne vous piège et vous fait retourner dans le passé. C'est méchant de ne pas donner de carotte à un âne, pourquoi ne l'avez-vous pas fait ? GAME OVER
+		}
+		Vous lui donner la carotte
+		{
+			L'âne vous félicite de ne pas être tombé dans son piège et vous offre une potion de soin
+			Vous continuez votre route jusqu'à ce que vous tombiez sur une fée qui vous demande de choisir un nombre entre 0 et 10 et, si vous choisissez le bon, elle vous récompensera avec quelque chose de grandiose 
+			Vous choisissez 7, qui est le nombre correct 
+			{
+				La fée vous donne une épée neuve ainsi qu'une paire de chaussures neuves et vous souhaite bonne chance pour la suite
+				En suivant votre route vous tombez sur un mont que vous décidez d'escalader. C'était un raccourci qui vous permet de grandement avancer 
+				La nuit tombe et vous êtes fatigué de votre escalade donc vous décidez de faire un feu de camp et de vous reposez pour la nuit.
+				Vous continuez votre route après un bon repos.
+				Grâce à votre carte, vous continuez votre chemin jusqu'à arriver à votre destination finale : La falaise  sacrée du plant de tomate magique.
+				Ici, vous rencontrerez votre dernière épreuve, l'épreuve du Père fourre-tout. Cette épreuve consiste en une simple énigme posée par le Père fourre-tout.
+				Son énigme est la suivante :  Á une famille j'appartiens, mais à une autre on m'assimile. Il existe plusieurs façon de m'utiliser et les italiens ont besoin de moi pour réaliser une
+				de leur création les plus connues ! Qui suis-je ? 
+				5 choix s'offrent à vous :
+			
+				Choix 1 :
+				{
+					Du gingembre. Et non la réponse n'est pas du gingembre. Enfin t'as pas fait d'efforts là. GAME OVER
+				}
+
+				Choix 2 : 
+				{
+					Une tomate. Et oui la bonne réponse était une tomate ! Pas trop compliqué normalement.
+					Le Père fourre-tout vous laisse passer et vous obtenez enfin la tomate magique.
+						
+					Choix 1 :
+					{
+						Vous mangez la tomate magique ????
+						MAIS T'ES COMPLÈTEMENT CON, POURQUOI T'AS FAIT ÇA, MAINTENANT TU NE PEUX PLUS SOIGNER L'AMOUR DE TA VIE. BAD ENDING
+					}
+	
+					Choix 2 : 
+					{
+						Vous rentrez chez vous et la donnez à votre bien aimée pour la soigner.
+						Bravo, vous avez sauvé votre bien aimée et êtes devenu un héros dans le village, GOOD ENDING.
+					}
+				}
+
+				Choix 3 :
+				{
+					Le gravier. Bah oui et une banane tant que t'y es. T'es complètement fou ma parole. GAME OVER
+				}
+
+				Choix 4 : 
+				{
+					Kamoulox. "Kakamou kakamou kakamoulox". Nan sérieusement c'est pas ça la bonne réponse, mais t'as quel âge pour connaître ça toi ? GAME OVER 
+				}
+
+				Choix 5 : 
+				{
+					La mer noire. T'as compris la question ? Parce que là t'es complètement à côté de la plaque mon vieux. GAME OVER
+				}
+			}
+			Vous choisissez un autre nombre que 7
+			{
+				La fée ne vous donne rien mais vous souhaite quand même une bonne chance
+				Il commence à faire nuit et vous tombez sur un vampire dans la forêt, il ne vous a pas encore remarqué
+				Vous tentez d'assassiner le vampire
+				{
+					Vous vous souvenez que vous n'avez plus d'épée, le vampire vous remarque et se délecte de votre "jus". Vous pensiez vraiment gagner contre un vampire à main nues ? GAME OVER
+				}
+				Vous vous cachez jusqu'à ce qu'il parte
+				{
+					Le vampire part et vous décidez d'établir un camp pour la nuit
+					Vous reprenez votre route après une bonne nuit de sommeil
+					Vous trouvez une sorte de gel étrange sur la route
+					Vous le touchez
+					{
+						Votre main s'enfonce, puis votre bras, et sans que vous vous en rendiez compte, le "gel" vous absorbe complètement
+						Ce "gel" était un slime, et il vient de se nourrir de vous, c'est dangereux de toucher des substances inconnus. GAME OVER
+					}
+					Vous l'ignorez et continuez votre chemin
+					{
+						Grâce à votre carte, vous continuez votre chemin jusqu'à arriver à votre destination finale : La falaise  sacrée du plant de tomate magique.
+						Ici, vous rencontrerez votre dernière épreuve, l'épreuve du Père fourre-tout. Cette épreuve consiste en une simple énigme posée par le Père fourre-tout.
+						Son énigme est la suivante :  Á une famille j'appartiens, mais à une autre on m'assimile. Il existe plusieurs façon de m'utiliser et les italiens ont besoin de moi pour réaliser une
+						de leur création les plus connues ! Qui suis-je ? 
+						5 choix s'offrent à vous :
+			
+						Choix 1 :
+						{
+							Du gingembre. Et non la réponse n'est pas du gingembre. Enfin t'as pas fait d'efforts là. GAME OVER
+						}
+
+						Choix 2 : 
+						{
+							Une tomate. Et oui la bonne réponse était une tomate ! Pas trop compliqué normalement.
+							Le Père fourre-tout vous laisse passer et vous obtenez enfin la tomate magique.
+						
+							Choix 1 :
+							{
+								Vous mangez la tomate magique ????
+								MAIS T'ES COMPLÈTEMENT CON, POURQUOI T'AS FAIT ÇA, MAINTENANT TU NE PEUX PLUS SOIGNER L'AMOUR DE TA VIE. BAD ENDING
+							}
+	
+							Choix 2 : 
+							{
+								Vous rentrez chez vous et la donnez à votre bien aimée pour la soigner.
+								Bravo, vous avez sauvé votre bien aimée et êtes devenu un héros dans le village, GOOD ENDING.
+							}
+						}
+
+						Choix 3 :
+						{
+							Le gravier. Bah oui et une banane tant que t'y es. T'es complètement fou ma parole. GAME OVER
+						}
+
+						Choix 4 : 
+						{
+							Kamoulox. "Kakamou kakamou kakamoulox". Nan sérieusement c'est pas ça la bonne réponse, mais t'as quel âge pour connaître ça toi ? GAME OVER 
+						}
+
+						Choix 5 : 
+						{
+							La mer noire. T'as compris la question ? Parce que là t'es complètement à côté de la plaque mon vieux. GAME OVER
+						}
+					}
+				}
+			}
+		}
+	}

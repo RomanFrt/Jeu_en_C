@@ -1,0 +1,21 @@
+Le sorcier est mécontent mais n'insiste pas.
+Votre maladie se soigne avec le temps, c'était une simple toux.
+La nuit tombe, vous décidez de faire un feu de camp et de vous reposez pour la nuit. 
+				
+Durant la nuit vous entendez des petits bruits de pas, vous ouvrez les yeux et voyez des nains en train de fouiller dans vos affaire. 
+Vous vous levez et les surprenez dans l'acte et ils vous implorent de les épargner.
+________________________________________________________________________________________
+|///////////////////////////////////////////////////////////////////////////////////////|
+|///////////////////////////////////////////////////////////////////////////////////////|
+|								/////			|
+|		      Vous épargnez les nains.               	/////	"epargner"	|
+|			  					/////			|
+|///////////////////////////////////////////////////////////////////////////////////////|
+|///////////////////////////////////////////////////////////////////////////////////////|	[#########..........] 50%
+|								/////		        |
+|		    Vous ne les épargnez pas 			/////			|
+|		et vous vous "débarrassez d'eux".       	/////	"debarasser"	|
+|								/////			|
+|///////////////////////////////////////////////////////////////////////////////////////|
+|///////////////////////////////////////////////////////////////////////////////////////|
+|_______________________________________________________________________________________|

@@ -1,0 +1,19 @@
+Il était une fois un jeune elfe qui vivait dans un village.
+Un jour sa mère tomba malade, mais les habitants du village en était totalement indifférent...
+
+En effet, les habitants sont des personnes peu compréhensive, le jeune elfe est donc livré à lui même pour soigner sa mère, jusqu'à ce qu'il entende parler de la tomate magique...
+________________________________________________________________________________________
+|///////////////////////////////////////////////////////////////////////////////////////|
+|///////////////////////////////////////////////////////////////////////////////////////|
+|								/////			|
+|              Vous restez aux cotés de votre mère.             /////     "rester"	|
+|			  					/////			|
+|///////////////////////////////////////////////////////////////////////////////////////|
+|///////////////////////////////////////////////////////////////////////////////////////|    [...................] 0%
+|								/////		        |
+| 	Vous partez du village pour aller chercher la	  	/////                   |
+|   fameuse tomate magique qui a le pouvoir de tout guérir.	/////	  "partir"	|
+|								/////			|
+|///////////////////////////////////////////////////////////////////////////////////////|
+|///////////////////////////////////////////////////////////////////////////////////////|
+|_______________________________________________________________________________________|

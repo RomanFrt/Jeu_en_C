@@ -1,0 +1,21 @@
+The sorcerer is clearly unhappy, but he doesn't insist. 
+Your sickness cures with time, it was just a cough.
+
+Night falls, you decide to light up a fireplace and to rest for the night.
+
+During the night, you hear little footstep noises, you open your eyes and you see gnomes, looking through your stuff. 
+You stand up and catch them in the act and they ask you to spare them.
+________________________________________________________________________________________
+|///////////////////////////////////////////////////////////////////////////////////////|
+|///////////////////////////////////////////////////////////////////////////////////////|
+|								/////			|
+|		You decide to spare the gnomes.               	/////	  "spare"	|
+|			  					/////			|
+|///////////////////////////////////////////////////////////////////////////////////////|
+|///////////////////////////////////////////////////////////////////////////////////////|	[#########..........] 50%
+|								/////		        |
+|	  You want to punish them for stealing your stuff.      /////	 "punish"	|
+|								/////			|
+|///////////////////////////////////////////////////////////////////////////////////////|
+|///////////////////////////////////////////////////////////////////////////////////////|
+|_______________________________________________________________________________________|

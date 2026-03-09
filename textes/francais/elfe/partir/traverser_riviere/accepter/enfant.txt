@@ -1,0 +1,18 @@
+Cet homme est super gentil ! Il vous permet de bien avancer sur votre route et vous donne une couverture ce qui vous permet d'arranger votre rhume.
+	
+Vous profitez de votre progression pour vous reposer et vous faire un feu de camp pour dormir, mais le matin en marchant vous vous perdez et vous croisez un jeune garçon qui pleure sur la route.
+________________________________________________________________________________________
+|///////////////////////////////////////////////////////////////////////////////////////|
+|///////////////////////////////////////////////////////////////////////////////////////|
+|								/////			|
+|		Vous l'ignorez et continuez votre chemin.       /////     "ignorer"	|
+|			  					/////			|
+|///////////////////////////////////////////////////////////////////////////////////////|
+|///////////////////////////////////////////////////////////////////////////////////////|     [#########..........] 50%
+|								/////		        |
+|  		  Vous essayez de ramener l'enfant dans		/////			|
+|			le village le plus proche.		/////	  "ramener"	|
+|								/////			|
+|///////////////////////////////////////////////////////////////////////////////////////|
+|///////////////////////////////////////////////////////////////////////////////////////|
+|_______________________________________________________________________________________|

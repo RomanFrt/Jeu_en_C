@@ -1,0 +1,25 @@
+L'histoire commence au village, votre femme/mari tombe malade et vous allez voir le sorcier du village pour un remède. 
+
+Le sorcier vous dit que le seul remède capable de guérir votre femme/mari est une tomate magique qui se trouve au sommet d'une falaise sacrée. 
+
+Pour arriver à la montagne, vous devrez traverser une forêt remplie de créatures magiques.
+
+Il vous donne une carte sur laquelle le chemin est inscrit et vous partez à l'aventure...
+En sortant du village, vous tombez sur un pont, détruit. Vous devez prendre votre premier choix :
+
+________________________________________________________________________________________
+|///////////////////////////////////////////////////////////////////////////////////////|
+|///////////////////////////////////////////////////////////////////////////////////////|
+|								/////			|
+|	Vous traversez la rivière mais tombez malade.		/////	 "traverser"	|
+|								/////			|
+|///////////////////////////////////////////////////////////////////////////////////////|
+|///////////////////////////////////////////////////////////////////////////////////////|		[...................] 0%
+|								/////		        |
+|	     Vous essayez de sauter par dessus 			/////	  "sauter"	|
+|	la rivière et risquez de tomber dans l'eau. 		/////	        	|
+|								/////			|
+|///////////////////////////////////////////////////////////////////////////////////////|
+|///////////////////////////////////////////////////////////////////////////////////////|
+|_______________________________________________________________________________________|
+
